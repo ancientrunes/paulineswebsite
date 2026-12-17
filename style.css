@@ -28,3 +28,9 @@ h1 {
 	letter-spacing: 10px;
 	color: palevioletred;
 }
+img {
+	height: 400px;
+	border: 10px;
+	border-style: ridge;
+	border-color: pink;
+}
